@@ -1,0 +1,69 @@
+/* configuração geral */
+* {
+  box-sizing: border-box;
+}
+
+/* reset de margem e fonte padrão */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* estilo do contêiner principal */
+.wrap {
+  width: 80%;
+  margin: 50px auto;
+  border: 2px dashed #4dc3ff; /* borda azul tracejada */
+}
+
+/* estilo das seções */
+.secao {
+  border: 2px dashed #0d00ff; /* borda azul escuro tracejada */
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* estilo do cabeçalho */
+.cabecalho {
+  display: flex; /* usa flexbox para centralizar os elementos */
+  align-items: center;  /* centraliza verticalmente */
+  justify-content: space-between; /* centraliza horizontalmente com espaço entre os elementos */
+  flex-wrap: wrap;
+  margin-top: 0; /* margem no topo para ficar com margem apenas nas secoes normais */
+}
+
+/* bloco do logo */
+.logo {
+  width: 300px; /* largura do logo */
+  height: 130px; /* altura do logo */
+  background-color: #4dc3ff; /* cor de fundo azul */
+}
+
+/* container dos menus */
+.menus {
+  display: flex;
+  gap: 30px; /* espaço entre os menus */
+}
+
+/* cada menu */
+.menu {
+  width: 130px; /* largura dos menus */
+  height: 130px; /* altura dos menus */
+  border: 2px dashed #00bfff; /* borda azul clara */
+  display: flex; /* usa flexbox para centralizar texto */
+  align-items: center; /* centraliza verticalmente */
+  justify-content: center; /* centraliza horizontalmente */
+  font-family: monospace; /* fonte estilo monoespaçada */
+  color: #4dc3ff; /* cor do texto azul claro */
+}
+
+
+/* altura da seção de conteúdo principal */
+.secao:nth-of-type(2) {
+  min-height: 300px; 
+}
+
+/* altura da seção de rodapé */
+.secao:nth-of-type(3) {
+  min-height: 250px; 
+}

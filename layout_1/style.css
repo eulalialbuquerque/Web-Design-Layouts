@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8ffea; /* fundo creme */
+    display: flex; /* flexbox para centralizar o wrap */
+    justify-content: center; /* centerwrap horizontalmente */
+    align-items: center; /* center o wrap verticalmente */
+    min-height: 100vh; /* body na altura total da viewport */
+}
+
+.wrap {
+    width: 80%; /* largura */
+    max-width: 1200px; /* largura máxima para telas grandes */
+    height: 300px; /* altura fixa q simula o tamanho da imagem */
+    background-color: transparent; /* borda e o texto */
+    border: 2px dashed #87CEEB; /* bord tracejada azul claro */
+    display: flex; /* flexbox para center o conteúdo e o indicador de largura */
+    flex-direction: column; /* itens em coluna */
+    justify-content: space-between; /* espaço do conteúdo principal e indicador */
+    align-items: flex-start; /* alinha à esquerda por padrão */
+    padding: 20px; /* padding interno q o conteúdo não toca nas bordas */
+    box-sizing: border-box; /* padding e border  incluídos na largura/altura */
+    color: #87CEEB; /* cor texto no wrap */
+    position: relative; /* posiciona o "WIDTH: 80%" */
+    text-align: left; /* texto dentro do wrap alinhado à esquerda */
+    font-weight: bold; /* texto do wrap em negrito */
+}
+
+.wrap::first-line {
+    text-align: left; /*primeira linha do conteúdo alinhada à esquerda */
+}
+
+/* estilo para o texto */
+.wrap {
+    text-align: left; /* texto principal alinhado à esquerda */
+}
+
+/* estilo indicador "WIDTH: 80%" */
+.width-indicator {
+    position: absolute; /* posicionamento absoluto dentro do .wrap */
+    bottom: -25px; /* -25px do fundo */
+    right: 10px; /* 10px da direita */
+    font-size: 0.8em; /* tamanho menor para o texto */
+    color: #68c8ee; /* cor azul claro */
+}

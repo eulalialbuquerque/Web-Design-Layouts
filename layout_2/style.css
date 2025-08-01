@@ -1,0 +1,42 @@
+/* remove margens e padding padrão */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* caixa geral com borda azul tracejada */
+.wrap {
+  width: 80%; /* largura do contêiner */
+  margin: 50px auto; /* centraliza na página */
+  border: 2px dashed #0d00ff; /* borda azul clara */
+  display: flex; /* usa flexbox */
+  align-items: center; /* alinha itens verticalmente */
+  justify-content: space-between; /* espaço entre os itens */
+  padding: 20px; /* espaço interno */
+}
+
+/* espaço do logotipo */
+.logo {
+  width: 300px; /* largura do logo */
+  height: 130px; /* altura do logo */
+  background-color: #4dc3ff; /* cor de fundo azul */
+}
+
+/* grupo dos menus */
+.menu-container {
+  display: flex; /* usa flexbox */
+  gap: 30px; /* espaço entre os menus */
+}
+
+/* cada menu */
+.menu {
+  width: 130px; /* largura dos menus */
+  height: 130px; /* altura dos menus */
+  border: 2px dashed #00bfff; /* borda azul clara */
+  display: flex; /* usa flexbox para centralizar texto */
+  align-items: center; /* centraliza verticalmente */
+  justify-content: center; /* centraliza horizontalmente */
+  font-family: monospace; /* fonte estilo monoespaçada */
+  color: #4dc3ff; /* cor do texto azul claro */
+}
